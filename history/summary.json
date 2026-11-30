@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 367,
-    "timeDay": 162,
-    "timeWeek": 176,
-    "timeMonth": 214,
-    "timeYear": 367,
+    "time": 366,
+    "timeDay": 37,
+    "timeWeek": 146,
+    "timeMonth": 209,
+    "timeYear": 366,
     "dailyMinutesDown": {}
   },
   {
@@ -28,11 +28,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
-    "time": 547,
-    "timeDay": 211,
-    "timeWeek": 239,
-    "timeMonth": 263,
-    "timeYear": 547,
+    "time": 546,
+    "timeDay": 394,
+    "timeWeek": 260,
+    "timeMonth": 266,
+    "timeYear": 546,
     "dailyMinutesDown": {
       "2026-07-09": 48
     }
@@ -48,11 +48,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 427,
-    "timeDay": 215,
-    "timeWeek": 217,
-    "timeMonth": 262,
-    "timeYear": 427,
+    "time": 425,
+    "timeDay": 63,
+    "timeWeek": 184,
+    "timeMonth": 257,
+    "timeYear": 425,
     "dailyMinutesDown": {}
   },
   {
@@ -66,11 +66,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
-    "time": 613,
-    "timeDay": 244,
-    "timeWeek": 417,
-    "timeMonth": 320,
-    "timeYear": 613,
+    "time": 612,
+    "timeDay": 403,
+    "timeWeek": 432,
+    "timeMonth": 322,
+    "timeYear": 612,
     "dailyMinutesDown": {
       "2026-07-09": 48
     }
@@ -86,11 +86,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.81%",
-    "time": 556,
-    "timeDay": 420,
-    "timeWeek": 371,
-    "timeMonth": 446,
-    "timeYear": 556,
+    "time": 554,
+    "timeDay": 92,
+    "timeWeek": 309,
+    "timeMonth": 438,
+    "timeYear": 554,
     "dailyMinutesDown": {
       "2026-04-24": 41,
       "2026-05-16": 496
@@ -107,11 +107,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
-    "time": 813,
-    "timeDay": 560,
-    "timeWeek": 2995,
-    "timeMonth": 1119,
-    "timeYear": 813,
+    "time": 812,
+    "timeDay": 756,
+    "timeWeek": 3019,
+    "timeMonth": 1133,
+    "timeYear": 812,
     "dailyMinutesDown": {
       "2026-05-18": 16,
       "2026-07-09": 47
@@ -123,18 +123,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/sulami.verixium.com.ico",
     "slug": "sulami",
     "status": "up",
-    "uptime": "99.85%",
+    "uptime": "99.86%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.99%",
-    "time": 1283,
-    "timeDay": 1047,
-    "timeWeek": 1258,
-    "timeMonth": 1261,
-    "timeYear": 1495,
-    "dailyMinutesDown": {
-      "2025-11-30": 19
-    }
+    "uptimeYear": "100.00%",
+    "time": 1280,
+    "timeDay": 454,
+    "timeWeek": 1189,
+    "timeMonth": 1253,
+    "timeYear": 1498,
+    "dailyMinutesDown": {}
   }
 ]
