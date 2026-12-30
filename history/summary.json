@@ -22,10 +22,10 @@
     "url": "https://komodo.verixium.qzz.io",
     "icon": "https://icons.duckduckgo.com/ip3/komodo.verixium.qzz.io.ico",
     "slug": "komodo-dev",
-    "status": "up",
+    "status": "down",
     "uptime": "99.99%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.94%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 508,
@@ -34,7 +34,8 @@
     "timeMonth": 246,
     "timeYear": 508,
     "dailyMinutesDown": {
-      "2026-07-09": 48
+      "2026-07-09": 48,
+      "2026-12-30": 1
     }
   },
   {
@@ -60,10 +61,10 @@
     "url": "https://n8n.verixium.qzz.io",
     "icon": "https://icons.duckduckgo.com/ip3/n8n.verixium.qzz.io.ico",
     "slug": "n8-n-dev",
-    "status": "up",
+    "status": "down",
     "uptime": "99.99%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 571,
@@ -72,7 +73,8 @@
     "timeMonth": 295,
     "timeYear": 571,
     "dailyMinutesDown": {
-      "2026-07-09": 48
+      "2026-07-09": 48,
+      "2026-12-30": 1
     }
   },
   {
@@ -101,9 +103,9 @@
     "url": "https://care.verixium.qzz.io",
     "icon": "https://icons.duckduckgo.com/ip3/care.verixium.qzz.io.ico",
     "slug": "care-dev",
-    "status": "up",
+    "status": "down",
     "uptime": "99.98%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
@@ -114,7 +116,8 @@
     "timeYear": 781,
     "dailyMinutesDown": {
       "2026-05-18": 16,
-      "2026-07-09": 47
+      "2026-07-09": 47,
+      "2026-12-30": 0
     }
   },
   {
